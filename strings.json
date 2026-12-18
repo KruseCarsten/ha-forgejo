@@ -1,0 +1,24 @@
+{
+      "config": {
+          "step": {
+                "user": {
+                        "title": "Connect to Forgejo",
+                                "data": {
+                                          "host": "Forgejo URL",
+                                                    "token": "API Access Token",
+                                                              "owner": "Repository Owner (User or Org)",
+                                                                        "repo": "Repository Name"
+                                                                                }
+                                                                                      }
+                                                                                          },
+                                                                                              "error": {
+                                                                                                    "cannot_connect": "Failed to connect to Forgejo instance",
+                                                                                                          "invalid_auth": "Invalid API token or repository not accessible",
+                                                                                                                "unknown": "Unexpected error"
+                                                                                                                    },
+                                                                                                                        "abort": {
+                                                                                                                              "already_configured": "This repository is already configured"
+                                                                                                                                  }
+                                                                                                                                    }
+                                                                                                                                    }
+
